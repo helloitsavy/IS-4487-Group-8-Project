@@ -1,1 +1,1 @@
-This contains our original datasets (in the Netflix Data folder), our slides (IS 4487 Project.pdf), our notebook, and our presentation video. 
+This contains our original datasets (in the Netflix Data folder), our slides (IS 4487 Project.pdf), and our notebook. The link to our presentation is at the top of the notebook, but you can also[ find it here](https://youtu.be/5M8m4azt0qc). 
